@@ -172,8 +172,7 @@ SIMPLIFICATION.\@  \D{Re'enjeJaCinmoSeZukte} terms are proofs (under an uncertai
 data Re'enjeJaCinmoSeZukte {a b}
                            (sz : Ka'e-SeZukte a)
                            (p : Prenu) :
-                           Set (suc (suc a) ⊔
-                                suc b) where
+                           Set (suc (suc a) ⊔ suc b) where
   cnm : Zukte p sz
       → (sc : Zilkai)
       → Co'eJaCinmo p sc sz
