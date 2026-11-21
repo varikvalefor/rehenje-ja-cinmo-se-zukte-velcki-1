@@ -56,6 +56,10 @@ open import Data.String
   using (
     String
   )
+open import Relation.Nullary
+  using (
+    ¬_
+  )
 \end{code}
 
 \section{le jicmu / The Basic}
@@ -94,8 +98,8 @@ ni'o ga jo ctaipe la'e zoi zoi.\ \F{Nonselsmu} \B x \B p\ .zoi.\ gi la'e zo'oi .
 A term of \F{Nonselsmu} \B x \B p exists iff \B x is meaningless to the prenu which is represented by \B p.
 
 \begin{code}
-Nonselsmu : ∀ {a} → {A : Set a} → A → Prenu → Set a
-Nonselsmu = {!!}
+Nonselsmu : ∀ {a} → {A : Set a} → A → Prenu → Level.Setω
+Nonselsmu x p = ∀ {b} → (B : Set b) → ¬ Smuni B x p
 \end{code}
 
 \subsection{le selkai se ctaipe / The Property/Quality Type}
@@ -191,7 +195,7 @@ module Dada where
 \begin{code}
   record IsDada {a}
                 (d : Ka'e-SeZukte a) :
-                Set (suc $ suc a) where
+                Level.Setω where
     field
       p : Prenu
       rjcsz : Re'enjeJaCinmoSeZukte {b = zero} d p
