@@ -13,6 +13,7 @@
 \newunicodechar{∀}{\ensuremath{\mathnormal\forall}}
 \newunicodechar{⊔}{\ensuremath{\mathnormal\sqcup}}
 \newunicodechar{λ}{\ensuremath{\mathnormal\lambda}}
+\newunicodechar{ω}{\ensuremath{\mathnormal\omega}}
 \newunicodechar{₁}{\ensuremath{\mathnormal{{}_1}}}
 
 \newcommand\Sym\AgdaSymbol
