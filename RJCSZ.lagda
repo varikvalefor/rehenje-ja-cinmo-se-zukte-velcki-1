@@ -195,12 +195,12 @@ module Dada where
 
 \begin{code}
   record IsDada {a}
-                (d : Ka'e-SeZukte a) :
+                (k : Ka'e-SeZukte a) :
                 Level.Setω where
     field
       p : Prenu
-      rjcsz : Re'enjeJaCinmoSeZukte {b = zero} d p
-      ns : Nonselsmu d p
+      rjcsz : Re'enjeJaCinmoSeZukte {b = zero} k p
+      ns : Nonselsmu k p
 \end{code}
 
 \begin{code}
