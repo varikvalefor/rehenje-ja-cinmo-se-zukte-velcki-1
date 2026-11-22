@@ -194,9 +194,7 @@ module Dada where
 \end{code}
 
 \begin{code}
-  record IsDada {a}
-                (k : Ka'e-SeZukte a) :
-                Level.Setω where
+  record IsDada {a} (k : Ka'e-SeZukte a) : Level.Setω where
     field
       p : Prenu
       rjcsz : Re'enjeJaCinmoSeZukte {b = zero} k p
