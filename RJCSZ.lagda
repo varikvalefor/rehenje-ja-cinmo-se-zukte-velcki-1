@@ -45,6 +45,7 @@
 
 open import Level
   using (
+    Setω;
     zero;
     suc;
     _⊔_
@@ -99,7 +100,7 @@ ni'o ga jo ctaipe la'e zoi zoi.\ \F{Nonselsmu} \B x \B p\ .zoi.\ gi la'e zo'oi .
 A term of \F{Nonselsmu} \B x \B p exists iff \B x is meaningless to the prenu which is represented by \B p.
 
 \begin{code}
-Nonselsmu : ∀ {a} → {A : Set a} → A → Prenu → Level.Setω
+Nonselsmu : ∀ {a} → {A : Set a} → A → Prenu → Setω
 Nonselsmu x p = ∀ {b} → (B : Set b) → ¬ Smuni B x p
 \end{code}
 
@@ -194,7 +195,7 @@ module Dada where
 \end{code}
 
 \begin{code}
-  record IsDada {a} (k : Ka'e-SeZukte a) : Level.Setω where
+  record IsDada {a} (k : Ka'e-SeZukte a) : Setω where
     field
       p : Prenu
       rjcsz : Re'enjeJaCinmoSeZukte {b = zero} k p
