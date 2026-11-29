@@ -234,12 +234,7 @@ ni'o ga jo ctaipe la'e zoi zoi.\ \F{FsLlm} \B s \B x \B p \B k\ .zoi.\ gi la'e z
 A term of \F{FsLlm} \B s \B x \B p \B k exists iff \B k is some process/event/(abstract state) of that (\B x is the output of an artificial (neural network), and \B s is the meaning (to \B p) of \B x).
 
 \begin{code}
-  FsLlm : ∀ {a}
-        → Set a
-        → String
-        → Prenu
-        → Ka'e-SeZukte a
-        → Set a
+  FsLlm : ∀ {a} → Set a → String → Prenu → Ka'e-SeZukte a → Set a
   FsLlm = {!!}
 \end{code}
 
