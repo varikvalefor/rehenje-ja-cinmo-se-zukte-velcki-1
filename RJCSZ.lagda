@@ -69,7 +69,7 @@ open import Relation.Nullary
 \subsection{le prenu se ctaipe / The Prenu Type}
 \paragraph{la .lojban.}
 ni'o la'oi .\F{Prenu}.\ se ctaipe lo co'e ja sinxa be lo prenu\\
-.i la .varik.\ na jinvi le du'u lo prenu cu ctaipe lo su'o co'e\sds  .i la'e di'u lijda co'e\\
+.i la .varik.\ na jinvi ja krici le du'u lo prenu cu ctaipe lo su'o co'e\sds  .i la'e di'u lijda co'e\\
 
 \paragraph{English}
 \F{Prenu} is the type of representations/whatever of prenu.\\
